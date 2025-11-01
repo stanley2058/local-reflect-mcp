@@ -2,7 +2,7 @@
   "name": "@stanley2058/local-reflect-mcp",
   "module": "index.ts",
   "type": "module",
-  "private": true,
+  "license": "MIT",
   "bin": {
     "local-reflect-mcp": "dist/index.js"
   },
