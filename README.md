@@ -72,7 +72,3 @@ function convertServerSideToolCallsWithReflection(
   return output;
 }
 ```
-
-```
-
-```
