@@ -1,0 +1,24 @@
+{
+  "name": "@stanley2058/local-reflect-mcp",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "local-reflect-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "bun build.ts && chmod +x dist/index.js"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "^1.20.2",
+    "@types/bun": "latest",
+    "zod": "3"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stanley2058/local-reflect-mcp.git"
+  }
+}
