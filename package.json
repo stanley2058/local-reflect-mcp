@@ -1,5 +1,6 @@
 {
   "name": "@stanley2058/local-reflect-mcp",
+  "version": "1.0.0",
   "module": "index.ts",
   "type": "module",
   "license": "MIT",

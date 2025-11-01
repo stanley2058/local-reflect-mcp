@@ -13187,7 +13187,7 @@ class StdioServerTransport {
 globalThis.PACKAGE_VERSION = "dev";
 var server = new McpServer({
   name: "local-reflect",
-  version: "undefined"
+  version: "1.0.0"
 });
 server.registerTool("local_reflect", {
   title: "Local Reflect",
